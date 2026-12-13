@@ -1,3 +1,13 @@
+SPDX-License-Identifier: MIT
+
+This project — a Python program that writes one short DIY perfume
+recipe inspired by the public notes of Coco Mademoiselle — is licensed
+under the MIT License below. You may use, copy, modify and redistribute
+the code and the recipe text it generates, including commercially,
+provided the copyright and permission notices are kept. The recipe is
+an original inspired-by blend, not the commercial formula, and is
+provided without warranty of any kind, as stated in full below.
+
 MIT License
 
 Copyright (c) 2026 bmbngn
